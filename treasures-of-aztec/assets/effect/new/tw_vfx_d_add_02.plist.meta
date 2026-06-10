@@ -1,0 +1,36 @@
+{
+  "ver": "1.2.6",
+  "uuid": "b3166565-be98-4521-b2c3-000854b65c00",
+  "importer": "asset",
+  "rawTextureUuid": "8c6c57b3-1be3-4c04-9b41-38b0299e5243",
+  "size": {
+    "width": 256,
+    "height": 256
+  },
+  "type": "Texture Packer",
+  "subMetas": {
+    "tw_vfx_d_add_02": {
+      "ver": "1.0.6",
+      "uuid": "bc04fa6f-af2d-4516-b0df-080eebb5b929",
+      "importer": "sprite-frame",
+      "rawTextureUuid": "8c6c57b3-1be3-4c04-9b41-38b0299e5243",
+      "trimType": "auto",
+      "trimThreshold": 1,
+      "rotated": false,
+      "offsetX": 0,
+      "offsetY": 0,
+      "trimX": 0,
+      "trimY": 0,
+      "width": 256,
+      "height": 256,
+      "rawWidth": 256,
+      "rawHeight": 256,
+      "borderTop": 0,
+      "borderBottom": 0,
+      "borderLeft": 0,
+      "borderRight": 0,
+      "spriteType": "normal",
+      "subMetas": {}
+    }
+  }
+}

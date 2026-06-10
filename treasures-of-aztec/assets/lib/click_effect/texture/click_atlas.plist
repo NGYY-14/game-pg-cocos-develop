@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>frames</key>
+	<dict>
+		<key>click_a</key>
+		<dict>
+			<key>aliases</key>
+			<array/>
+			<key>spriteOffset</key>
+			<string>{0,0}</string>
+			<key>spriteSize</key>
+			<string>{198,198}</string>
+			<key>spriteSourceSize</key>
+			<string>{200,200}</string>
+			<key>textureRect</key>
+			<string>{{1,1},{198,198}}</string>
+			<key>textureRotated</key>
+			<false/>
+		</dict>
+		<key>click_b</key>
+		<dict>
+			<key>aliases</key>
+			<array/>
+			<key>spriteOffset</key>
+			<string>{0,0}</string>
+			<key>spriteSize</key>
+			<string>{170,170}</string>
+			<key>spriteSourceSize</key>
+			<string>{200,200}</string>
+			<key>textureRect</key>
+			<string>{{395,1},{170,170}}</string>
+			<key>textureRotated</key>
+			<false/>
+		</dict>
+		<key>click_c</key>
+		<dict>
+			<key>aliases</key>
+			<array/>
+			<key>spriteOffset</key>
+			<string>{0,0}</string>
+			<key>spriteSize</key>
+			<string>{192,192}</string>
+			<key>spriteSourceSize</key>
+			<string>{200,200}</string>
+			<key>textureRect</key>
+			<string>{{201,1},{192,192}}</string>
+			<key>textureRotated</key>
+			<false/>
+		</dict>
+	</dict>
+	<key>metadata</key>
+	<dict>
+		<key>format</key>
+		<integer>3</integer>
+		<key>pixelFormat</key>
+		<string>RGBA8888</string>
+		<key>premultiplyAlpha</key>
+		<false/>
+		<key>realTextureFileName</key>
+		<string>click_atlas.png</string>
+		<key>size</key>
+		<string>{566,200}</string>
+		<key>smartupdate</key>
+		<string>click_a / click_b / click_c from assets/json/resources/06a2efcb5.d39db.json (top-left).</string>
+		<key>textureFileName</key>
+		<string>click_atlas.png</string>
+	</dict>
+</dict>
+</plist>

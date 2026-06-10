@@ -1,0 +1,48 @@
+{
+  "FeatureBuy": {
+      "FeatureBuyOnly": "การซื้อฟีเจอร์เท่านั้น",
+      "BetForFeatureBuyOnly": "เดิมพันนี้พร้อมให้บริการสำหรับ<span style='color:white'>การซื้อฟีเจอร์</span>เท่านั้น",
+      "BetSuggestion": "เดิมพัน <span style='color:white'>%{amount} หรือมากกว่า</span>เพื่อหมุน!",
+      "Acknowledge": "เข้าใจแล้ว"
+  },
+  "InfoboardMessage": {
+      "Win": "ชนะ",
+      "TotalWin": "เงินรางวัลรวม"
+  },
+  "SettingMenu": {
+      "WalletLoading": "กำลังโหลด",
+      "SettingSliderNumNone": "ไม่มี",
+      "BalanceWord": "ยอดเงินคงเหลือ",
+      "WinPrizeWord": "ชนะ",
+      "WalletRetry": "ลองอีกครั้ง",
+      "SettingCloseWord": "ปิด",
+      "SettingHistoryWord": "ประวัติ",
+      "SettingPayoutWord": "ตารางการจ่ายเงินรางวัล",
+      "SettingRulesWord": "กฎ",
+      "SettingSoundWord": "เสียง",
+      "TurboSpinEnable": "เปิดการหมุนเทอร์โบ",
+      "TurboSpinDisable": "ปิดการหมุนเทอร์โบ",
+      "BiggestBet": "เดิมพันสูงสุด",
+      "SmallestBet": "เดิมพันต่ำสุด",
+      "SettingQuitWord": "ออก",
+      "Bet": "เดิมพัน",
+      "Max": "สุด",
+      "FreeGame": "เกมเล่นฟรี",
+      "RollOver": "โรลโอเวอร์"
+  },
+  "SettingMenuHelper": {
+      "QuitGameTitle": "ออกจากเกม",
+      "QuitGameMessage": "คุณแน่ใจหรือไม่ว่าต้องการที่จะออก",
+      "Cancel": "ยกเลิก",
+      "Quit": "ออก",
+      "ReevaluateBet": "ตัวเลือกเดิมพันได้รับการอัปเดตแล้ว กรุณาเลือกตัวเลือกเดิมพันใหม่",
+      "Select": "ตัวเลือกเดิมพัน"
+  },
+  "TreasuresOfAztec": {
+      "Title": "\r\nขุมทรัพย์แห่งแอซเท็ค"
+  },
+  "TreasuresOfAztecSymbolPopOut": {
+      "WildDescription": "สัญลักษณ์ Wild แทนที่สัญลักษณ์ทั้งหมด ยกเว้นสัญลักษณ์ Scatter ",
+      "ScatterDescription": "สัญลักษณ์กระจาย 4 ตัวหรือมากกว่าจะเริ่มการหมุนฟรี"
+  }
+}
